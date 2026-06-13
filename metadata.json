@@ -1,0 +1,6 @@
+{
+  "name": "Clinical Care & Patient Portal",
+  "description": "Hopewell General Hospital website. Features dynamic specialty listings, a Gemini-powered Symptom Triage Tool, online scheduling, and a full inquiry management admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
